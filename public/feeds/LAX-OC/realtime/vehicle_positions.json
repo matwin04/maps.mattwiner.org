@@ -1,29 +1,29 @@
 {
   "header": {
     "gtfsRealtimeVersion": "1.0",
-    "timestamp": "1798606149"
+    "timestamp": "1798615169"
   },
   "entity": [
     {
-      "id": "1798606149_0_2103",
+      "id": "1798615169_0_2103",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602379",
+          "tripId": "13602377",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "30"
         },
         "position": {
-          "latitude": 33.85957336425781,
-          "longitude": -117.92359924316406,
-          "bearing": 270,
+          "latitude": 33.859615325927734,
+          "longitude": -117.7841796875,
+          "bearing": 60,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606100",
+        "timestamp": "1798615100",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "2103",
@@ -32,133 +32,106 @@
       }
     },
     {
-      "id": "1798606149_1_2111",
+      "id": "1798615169_1_2105",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13603267",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "129"
-        },
-        "position": {
-          "latitude": 33.931888580322266,
-          "longitude": -117.95578002929688,
-          "bearing": 255,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606105",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2111",
-          "label": "2111"
-        }
-      }
-    },
-    {
-      "id": "1798606149_2_2112",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602512",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "35"
-        },
-        "position": {
-          "latitude": 33.81891632080078,
-          "longitude": -117.9588394165039,
-          "bearing": 345,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798605954",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2112",
-          "label": "2112"
-        }
-      }
-    },
-    {
-      "id": "1798606149_3_2113",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602642",
+          "tripId": "13602701",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "42"
         },
         "position": {
-          "latitude": 33.83124923706055,
-          "longitude": -117.83628845214844,
-          "bearing": 165,
+          "latitude": 33.8399658203125,
+          "longitude": -117.88990783691406,
+          "bearing": 105,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606097",
+        "timestamp": "1798615111",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
-          "id": "2113",
-          "label": "2113"
+          "id": "2105",
+          "label": "2105"
         }
       }
     },
     {
-      "id": "1798606149_4_2119",
+      "id": "1798615169_2_2108",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602539",
+          "tripId": "13603915",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "38"
+          "routeId": "0"
         },
         "position": {
-          "latitude": 33.847198486328125,
-          "longitude": -117.91007995605469,
-          "bearing": 75,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606103",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2119",
-          "label": "2119"
-        }
-      }
-    },
-    {
-      "id": "1798606149_5_2120",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602384",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "30"
-        },
-        "position": {
-          "latitude": 33.86676788330078,
-          "longitude": -117.81912994384766,
+          "latitude": 33.85390090942383,
+          "longitude": -117.93020629882812,
           "bearing": 90,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606077",
+        "timestamp": "1798615119",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2108",
+          "label": "2108"
+        }
+      }
+    },
+    {
+      "id": "1798615169_3_2116",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13602587",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "38"
+        },
+        "position": {
+          "latitude": 33.846458435058594,
+          "longitude": -118.02816009521484,
+          "bearing": 255,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615094",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2116",
+          "label": "2116"
+        }
+      }
+    },
+    {
+      "id": "1798615169_4_2120",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13603842",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "0"
+        },
+        "position": {
+          "latitude": 33.857765197753906,
+          "longitude": -117.89058685302734,
+          "bearing": 345,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615138",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "2120",
@@ -167,25 +140,25 @@
       }
     },
     {
-      "id": "1798606149_6_2121",
+      "id": "1798615169_5_2121",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602800",
+          "tripId": "13602838",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "59"
         },
         "position": {
-          "latitude": 33.91815948486328,
-          "longitude": -117.86759948730469,
-          "bearing": 75,
+          "latitude": 33.7896842956543,
+          "longitude": -117.85530090332031,
+          "bearing": 270,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606105",
+        "timestamp": "1798615106",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "2121",
@@ -194,25 +167,25 @@
       }
     },
     {
-      "id": "1798606149_7_2125",
+      "id": "1798615169_6_2125",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602734",
+          "tripId": "13603901",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "46"
+          "routeId": "0"
         },
         "position": {
-          "latitude": 33.817848205566406,
-          "longitude": -117.94547271728516,
-          "bearing": 75,
+          "latitude": 33.74347686767578,
+          "longitude": -118.100830078125,
+          "bearing": 120,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606092",
+        "timestamp": "1798615152",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "2125",
@@ -221,79 +194,25 @@
       }
     },
     {
-      "id": "1798606149_8_2126",
+      "id": "1798615169_7_2129",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602327",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "26"
-        },
-        "position": {
-          "latitude": 33.870182037353516,
-          "longitude": -117.9428939819336,
-          "bearing": 75,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606134",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2126",
-          "label": "2126"
-        }
-      }
-    },
-    {
-      "id": "1798606149_9_2128",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603893",
+          "tripId": "13603897",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "0"
         },
         "position": {
-          "latitude": 33.857765197753906,
-          "longitude": -117.89097595214844,
-          "bearing": 330,
+          "latitude": 33.875362396240234,
+          "longitude": -118.10102844238281,
+          "bearing": 15,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606123",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2128",
-          "label": "2128"
-        }
-      }
-    },
-    {
-      "id": "1798606149_10_2129",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602376",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "30"
-        },
-        "position": {
-          "latitude": 33.8587532043457,
-          "longitude": -118.01960754394531,
-          "bearing": 90,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606134",
+        "timestamp": "1798615141",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "2129",
@@ -302,79 +221,25 @@
       }
     },
     {
-      "id": "1798606149_11_2131",
+      "id": "1798615169_8_2136",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602270",
+          "tripId": "13603922",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "25"
+          "routeId": "0"
         },
         "position": {
-          "latitude": 33.85916519165039,
-          "longitude": -117.99092102050781,
-          "bearing": 270,
+          "latitude": 33.93904113769531,
+          "longitude": -117.93930053710938,
+          "bearing": 90,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606104",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2131",
-          "label": "2131"
-        }
-      }
-    },
-    {
-      "id": "1798606149_12_2132",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603307",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "129"
-        },
-        "position": {
-          "latitude": 33.93180847167969,
-          "longitude": -117.95757293701172,
-          "bearing": 75,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606120",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2132",
-          "label": "2132"
-        }
-      }
-    },
-    {
-      "id": "1798606149_13_2136",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603369",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "143"
-        },
-        "position": {
-          "latitude": 33.93916702270508,
-          "longitude": -117.937744140625,
-          "bearing": 270,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606124",
+        "timestamp": "1798615125",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "2136",
@@ -383,25 +248,25 @@
       }
     },
     {
-      "id": "1798606149_14_2137",
+      "id": "1798615169_9_2137",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602333",
+          "tripId": "13603892",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "26"
+          "routeId": "0"
         },
         "position": {
-          "latitude": 33.878116607666016,
-          "longitude": -117.88728332519531,
-          "bearing": 255,
+          "latitude": 33.85768508911133,
+          "longitude": -117.89127349853516,
+          "bearing": 330,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606120",
+        "timestamp": "1798615120",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "2137",
@@ -410,25 +275,25 @@
       }
     },
     {
-      "id": "1798606149_15_2139",
+      "id": "1798615169_10_2139",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602763",
+          "tripId": "13603887",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "46"
+          "routeId": "0"
         },
         "position": {
-          "latitude": 33.810691833496094,
-          "longitude": -118.07196044921875,
-          "bearing": 165,
+          "latitude": 33.8531608581543,
+          "longitude": -117.85807037353516,
+          "bearing": 330,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606083",
+        "timestamp": "1798615143",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "2139",
@@ -437,281 +302,686 @@
       }
     },
     {
-      "id": "1798606149_16_2140",
+      "id": "1798615169_11_2164",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602504",
+          "tripId": "13517934",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "35"
+          "routeId": "0"
         },
         "position": {
-          "latitude": 33.74421691894531,
-          "longitude": -117.95504760742188,
-          "bearing": 180,
+          "latitude": 33.764278411865234,
+          "longitude": -117.92446899414062,
+          "bearing": 255,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606081",
+        "timestamp": "1798615145",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
-          "id": "2140",
-          "label": "2140"
+          "id": "2164",
+          "label": "2164"
         }
       }
     },
     {
-      "id": "1798606149_17_2146",
+      "id": "1798615169_12_2168",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602572",
+          "tripId": "13324944",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "38"
+          "routeId": "29"
         },
         "position": {
-          "latitude": 33.84732437133789,
-          "longitude": -117.90099334716797,
-          "bearing": 270,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606082",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2146",
-          "label": "2146"
-        }
-      }
-    },
-    {
-      "id": "1798606149_18_2147",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602835",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "59"
-        },
-        "position": {
-          "latitude": 33.73813247680664,
-          "longitude": -117.8502426147461,
+          "latitude": 33.73759841918945,
+          "longitude": -117.98927307128906,
           "bearing": 360,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606124",
+        "timestamp": "1798615097",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
-          "id": "2147",
-          "label": "2147"
+          "id": "2168",
+          "label": "2168"
         }
       }
     },
     {
-      "id": "1798606149_19_2148",
+      "id": "1798615169_13_2174",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13518045",
+          "tripId": "13369598",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "60"
+        },
+        "position": {
+          "latitude": 33.75918197631836,
+          "longitude": -117.98883056640625,
+          "bearing": 75,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615144",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2174",
+          "label": "2174"
+        }
+      }
+    },
+    {
+      "id": "1798615169_14_2176",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13517413",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "0"
         },
         "position": {
-          "latitude": 33.881526947021484,
-          "longitude": -117.92593383789062,
+          "latitude": 33.70610809326172,
+          "longitude": -117.78651428222656,
+          "bearing": 210,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615123",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2176",
+          "label": "2176"
+        }
+      }
+    },
+    {
+      "id": "1798615169_15_2180",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13518196",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "0"
+        },
+        "position": {
+          "latitude": 33.76456832885742,
+          "longitude": -117.92573547363281,
+          "bearing": 240,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615107",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2180",
+          "label": "2180"
+        }
+      }
+    },
+    {
+      "id": "1798615169_16_2182",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13324614",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "43"
+        },
+        "position": {
+          "latitude": 33.7617301940918,
+          "longitude": -117.92044067382812,
           "bearing": 165,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606116",
+        "timestamp": "1798615104",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
-          "id": "2148",
-          "label": "2148"
+          "id": "2182",
+          "label": "2182"
         }
       }
     },
     {
-      "id": "1798606149_20_2149",
+      "id": "1798615169_17_2183",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13324599",
+          "tripId": "13369531",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "43"
+          "routeId": "60"
         },
         "position": {
-          "latitude": 33.754905700683594,
-          "longitude": -117.9201431274414,
-          "bearing": 345,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606107",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2149",
-          "label": "2149"
-        }
-      }
-    },
-    {
-      "id": "1798606149_21_2150",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13517677",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "0"
-        },
-        "position": {
-          "latitude": 33.785369873046875,
-          "longitude": -118.02903747558594,
+          "latitude": 33.76008605957031,
+          "longitude": -117.86346435546875,
           "bearing": 270,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606089",
+        "timestamp": "1798615128",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
-          "id": "2150",
-          "label": "2150"
+          "id": "2183",
+          "label": "2183"
         }
       }
     },
     {
-      "id": "1798606149_22_2153",
+      "id": "1798615169_18_2186",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13324481",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "56"
-        },
-        "position": {
-          "latitude": 33.773983001708984,
-          "longitude": -117.95184326171875,
-          "bearing": 75,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606104",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2153",
-          "label": "2153"
-        }
-      }
-    },
-    {
-      "id": "1798606149_23_2154",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13517920",
+          "tripId": "13518161",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "0"
         },
         "position": {
-          "latitude": 33.77443313598633,
-          "longitude": -118.0894546508789,
-          "bearing": 90,
+          "latitude": 33.82956314086914,
+          "longitude": -117.92952728271484,
+          "bearing": 135,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606097",
+        "timestamp": "1798615120",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
-          "id": "2154",
-          "label": "2154"
+          "id": "2186",
+          "label": "2186"
         }
       }
     },
     {
-      "id": "1798606149_24_2156",
+      "id": "1798615169_19_2208",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13325634",
+          "tripId": "13325106",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "54"
+          "routeId": "64"
         },
         "position": {
-          "latitude": 33.78828811645508,
-          "longitude": -118.01226043701172,
-          "bearing": 90,
+          "latitude": 33.745574951171875,
+          "longitude": -117.86103820800781,
+          "bearing": 255,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606119",
+        "timestamp": "1798615115",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
-          "id": "2156",
-          "label": "2156"
+          "id": "2208",
+          "label": "2208"
         }
       }
     },
     {
-      "id": "1798606149_25_2158",
+      "id": "1798615169_20_2209",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13369554",
+          "tripId": "13369558",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "60"
         },
         "position": {
-          "latitude": 33.75930404663086,
-          "longitude": -117.97853088378906,
+          "latitude": 33.759796142578125,
+          "longitude": -117.84217071533203,
+          "bearing": 90,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615138",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2209",
+          "label": "2209"
+        }
+      }
+    },
+    {
+      "id": "1798615169_21_2212",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13517739",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "0"
+        },
+        "position": {
+          "latitude": 33.70240783691406,
+          "longitude": -117.92671203613281,
+          "bearing": 135,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615094",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2212",
+          "label": "2212"
+        }
+      }
+    },
+    {
+      "id": "1798615169_22_2218",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13349839",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "53"
+        },
+        "position": {
+          "latitude": 33.716426849365234,
+          "longitude": -117.86808013916016,
+          "bearing": 180,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615109",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2218",
+          "label": "2218"
+        }
+      }
+    },
+    {
+      "id": "1798615169_23_2222",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13326389",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "50"
+        },
+        "position": {
+          "latitude": 33.80312728881836,
+          "longitude": -118.05679321289062,
+          "bearing": 270,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615147",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2222",
+          "label": "2222"
+        }
+      }
+    },
+    {
+      "id": "1798615169_24_2228",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13325517",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "47"
+        },
+        "position": {
+          "latitude": 33.670135498046875,
+          "longitude": -117.90794372558594,
+          "bearing": 180,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615101",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2228",
+          "label": "2228"
+        }
+      }
+    },
+    {
+      "id": "1798615169_25_2229",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13349840",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "53"
+        },
+        "position": {
+          "latitude": 33.808597564697266,
+          "longitude": -117.86725616455078,
+          "bearing": 165,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615140",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2229",
+          "label": "2229"
+        }
+      }
+    },
+    {
+      "id": "1798615169_26_2231",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13326731",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "66"
+        },
+        "position": {
+          "latitude": 33.73451614379883,
+          "longitude": -117.88533782958984,
+          "bearing": 270,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615141",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2231",
+          "label": "2231"
+        }
+      }
+    },
+    {
+      "id": "1798615169_27_2241",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13518218",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "0"
+        },
+        "position": {
+          "latitude": 33.70425796508789,
+          "longitude": -117.926513671875,
+          "bearing": 270,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615143",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2241",
+          "label": "2241"
+        }
+      }
+    },
+    {
+      "id": "1798615169_28_2242",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13324204",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "55"
+        },
+        "position": {
+          "latitude": 33.63609313964844,
+          "longitude": -117.92972564697266,
           "bearing": 75,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606088",
+        "timestamp": "1798615109",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
-          "id": "2158",
-          "label": "2158"
+          "id": "2242",
+          "label": "2242"
         }
       }
     },
     {
-      "id": "1798606149_26_2162",
+      "id": "1798615169_29_2245",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13324598",
+          "tripId": "13518147",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "0"
+        },
+        "position": {
+          "latitude": 33.69167709350586,
+          "longitude": -117.91970825195312,
+          "bearing": 255,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615094",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2245",
+          "label": "2245"
+        }
+      }
+    },
+    {
+      "id": "1798615169_30_2246",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13349793",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "53"
+        },
+        "position": {
+          "latitude": 33.786643981933594,
+          "longitude": -117.86730194091797,
+          "bearing": 345,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615133",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2246",
+          "label": "2246"
+        }
+      }
+    },
+    {
+      "id": "1798615169_31_2248",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13518179",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "0"
+        },
+        "position": {
+          "latitude": 33.726951599121094,
+          "longitude": -117.9815902709961,
+          "bearing": 120,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615114",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2248",
+          "label": "2248"
+        }
+      }
+    },
+    {
+      "id": "1798615169_32_2249",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13325107",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "64"
+        },
+        "position": {
+          "latitude": 33.74479293823242,
+          "longitude": -117.95524597167969,
+          "bearing": 75,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615133",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2249",
+          "label": "2249"
+        }
+      }
+    },
+    {
+      "id": "1798615169_33_2260",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13517740",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "0"
+        },
+        "position": {
+          "latitude": 33.76016616821289,
+          "longitude": -117.83123779296875,
+          "bearing": 180,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615112",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2260",
+          "label": "2260"
+        }
+      }
+    },
+    {
+      "id": "1798615169_34_2261",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13518087",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "0"
+        },
+        "position": {
+          "latitude": 33.6148796081543,
+          "longitude": -117.70751953125,
+          "bearing": 300,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615098",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2261",
+          "label": "2261"
+        }
+      }
+    },
+    {
+      "id": "1798615169_35_2331",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13324940",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "29"
+        },
+        "position": {
+          "latitude": 33.65340042114258,
+          "longitude": -117.99530029296875,
+          "bearing": 15,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615133",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "2331",
+          "label": "2331"
+        }
+      }
+    },
+    {
+      "id": "1798615169_36_5137",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13324615",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "43"
@@ -725,1276 +995,7 @@
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606133",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2162",
-          "label": "2162"
-        }
-      }
-    },
-    {
-      "id": "1798606149_27_2164",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325083",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "64"
-        },
-        "position": {
-          "latitude": 33.74561309814453,
-          "longitude": -117.8609390258789,
-          "bearing": 255,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606114",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2164",
-          "label": "2164"
-        }
-      }
-    },
-    {
-      "id": "1798606149_28_2166",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325632",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "54"
-        },
-        "position": {
-          "latitude": 33.792686462402344,
-          "longitude": -117.76226043701172,
-          "bearing": 285,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606097",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2166",
-          "label": "2166"
-        }
-      }
-    },
-    {
-      "id": "1798606149_29_2171",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325656",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "54"
-        },
-        "position": {
-          "latitude": 33.78960418701172,
-          "longitude": -117.8879623413086,
-          "bearing": 255,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606115",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2171",
-          "label": "2171"
-        }
-      }
-    },
-    {
-      "id": "1798606149_30_2181",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13326382",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "50"
-        },
-        "position": {
-          "latitude": 33.8030891418457,
-          "longitude": -117.95504760742188,
-          "bearing": 75,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606134",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2181",
-          "label": "2181"
-        }
-      }
-    },
-    {
-      "id": "1798606149_31_2182",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13324600",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "43"
-        },
-        "position": {
-          "latitude": 33.680904388427734,
-          "longitude": -117.91921997070312,
-          "bearing": 345,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606096",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2182",
-          "label": "2182"
-        }
-      }
-    },
-    {
-      "id": "1798606149_32_2183",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13326726",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "66"
-        },
-        "position": {
-          "latitude": 33.71831512451172,
-          "longitude": -117.80921173095703,
-          "bearing": 315,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606123",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2183",
-          "label": "2183"
-        }
-      }
-    },
-    {
-      "id": "1798606149_33_2186",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13324938",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "29"
-        },
-        "position": {
-          "latitude": 33.759056091308594,
-          "longitude": -117.98985290527344,
-          "bearing": 180,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606119",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2186",
-          "label": "2186"
-        }
-      }
-    },
-    {
-      "id": "1798606149_34_2187",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13324597",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "43"
-        },
-        "position": {
-          "latitude": 33.84687042236328,
-          "longitude": -117.92369079589844,
-          "bearing": 345,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606107",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2187",
-          "label": "2187"
-        }
-      }
-    },
-    {
-      "id": "1798606149_35_2189",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13324935",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "29"
-        },
-        "position": {
-          "latitude": 33.83696365356445,
-          "longitude": -117.99427795410156,
-          "bearing": 330,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606096",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2189",
-          "label": "2189"
-        }
-      }
-    },
-    {
-      "id": "1798606149_36_2192",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13324487",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "56"
-        },
-        "position": {
-          "latitude": 33.77377700805664,
-          "longitude": -118.00079345703125,
-          "bearing": 255,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606075",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2192",
-          "label": "2192"
-        }
-      }
-    },
-    {
-      "id": "1798606149_37_2193",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13518111",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "0"
-        },
-        "position": {
-          "latitude": 33.76506042480469,
-          "longitude": -117.92301177978516,
-          "bearing": 180,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606110",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2193",
-          "label": "2193"
-        }
-      }
-    },
-    {
-      "id": "1798606149_38_2205",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325729",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "123"
-        },
-        "position": {
-          "latitude": 33.77274703979492,
-          "longitude": -118.03968048095703,
-          "bearing": 30,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606106",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2205",
-          "label": "2205"
-        }
-      }
-    },
-    {
-      "id": "1798606149_39_2206",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13517631",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "0"
-        },
-        "position": {
-          "latitude": 33.84514617919922,
-          "longitude": -117.82486724853516,
-          "bearing": 240,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606101",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2206",
-          "label": "2206"
-        }
-      }
-    },
-    {
-      "id": "1798606149_40_2209",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13350419",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "1"
-        },
-        "position": {
-          "latitude": 33.61438751220703,
-          "longitude": -117.86793518066406,
-          "bearing": 210,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606084",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2209",
-          "label": "2209"
-        }
-      }
-    },
-    {
-      "id": "1798606149_41_2212",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13326092",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "37"
-        },
-        "position": {
-          "latitude": 33.77451705932617,
-          "longitude": -117.9378433227539,
-          "bearing": 360,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606094",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2212",
-          "label": "2212"
-        }
-      }
-    },
-    {
-      "id": "1798606149_42_2216",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13518143",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "0"
-        },
-        "position": {
-          "latitude": 33.69743347167969,
-          "longitude": -117.9256362915039,
-          "bearing": 345,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606113",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2216",
-          "label": "2216"
-        }
-      }
-    },
-    {
-      "id": "1798606149_43_2218",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13349834",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "53"
-        },
-        "position": {
-          "latitude": 33.71745300292969,
-          "longitude": -117.86803436279297,
-          "bearing": 180,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606109",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2218",
-          "label": "2218"
-        }
-      }
-    },
-    {
-      "id": "1798606149_44_2222",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13326420",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "50"
-        },
-        "position": {
-          "latitude": 33.78248977661133,
-          "longitude": -118.10258483886719,
-          "bearing": 360,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606086",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2222",
-          "label": "2222"
-        }
-      }
-    },
-    {
-      "id": "1798606149_45_2224",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325728",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "123"
-        },
-        "position": {
-          "latitude": 33.87803268432617,
-          "longitude": -117.88548278808594,
-          "bearing": 75,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606099",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2224",
-          "label": "2224"
-        }
-      }
-    },
-    {
-      "id": "1798606149_46_2226",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325479",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "47"
-        },
-        "position": {
-          "latitude": 33.83301544189453,
-          "longitude": -117.91294860839844,
-          "bearing": 345,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606105",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2226",
-          "label": "2226"
-        }
-      }
-    },
-    {
-      "id": "1798606149_47_2228",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325533",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "47"
-        },
-        "position": {
-          "latitude": 33.6561164855957,
-          "longitude": -117.91815185546875,
-          "bearing": 90,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606136",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2228",
-          "label": "2228"
-        }
-      }
-    },
-    {
-      "id": "1798606149_48_2229",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13349829",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "53"
-        },
-        "position": {
-          "latitude": 33.80645751953125,
-          "longitude": -117.8672103881836,
-          "bearing": 165,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606133",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2229",
-          "label": "2229"
-        }
-      }
-    },
-    {
-      "id": "1798606149_49_2232",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13369553",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "60"
-        },
-        "position": {
-          "latitude": 33.75996398925781,
-          "longitude": -117.87863159179688,
-          "bearing": 90,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606130",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2232",
-          "label": "2232"
-        }
-      }
-    },
-    {
-      "id": "1798606149_50_2233",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13326413",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "50"
-        },
-        "position": {
-          "latitude": 33.80904769897461,
-          "longitude": -117.84888458251953,
-          "bearing": 90,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606121",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2233",
-          "label": "2233"
-        }
-      }
-    },
-    {
-      "id": "1798606149_51_2235",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13349789",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "53"
-        },
-        "position": {
-          "latitude": 33.68579864501953,
-          "longitude": -117.8558349609375,
-          "bearing": 285,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606118",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2235",
-          "label": "2235"
-        }
-      }
-    },
-    {
-      "id": "1798606149_52_2238",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13326091",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "37"
-        },
-        "position": {
-          "latitude": 33.856285095214844,
-          "longitude": -117.94178009033203,
-          "bearing": 360,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606093",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2238",
-          "label": "2238"
-        }
-      }
-    },
-    {
-      "id": "1798606149_53_2240",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13324160",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "55"
-        },
-        "position": {
-          "latitude": 33.655540466308594,
-          "longitude": -117.91927337646484,
-          "bearing": 180,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606104",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2240",
-          "label": "2240"
-        }
-      }
-    },
-    {
-      "id": "1798606149_54_2241",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13324192",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "55"
-        },
-        "position": {
-          "latitude": 33.696693420410156,
-          "longitude": -117.88539123535156,
-          "bearing": 360,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606126",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2241",
-          "label": "2241"
-        }
-      }
-    },
-    {
-      "id": "1798606149_55_2242",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13324193",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "55"
-        },
-        "position": {
-          "latitude": 33.6363410949707,
-          "longitude": -117.92262268066406,
-          "bearing": 255,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606110",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2242",
-          "label": "2242"
-        }
-      }
-    },
-    {
-      "id": "1798606149_56_2244",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13326722",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "66"
-        },
-        "position": {
-          "latitude": 33.7357063293457,
-          "longitude": -117.9109115600586,
-          "bearing": 300,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606116",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2244",
-          "label": "2244"
-        }
-      }
-    },
-    {
-      "id": "1798606149_57_2246",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13349788",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "53"
-        },
-        "position": {
-          "latitude": 33.787384033203125,
-          "longitude": -117.86725616455078,
-          "bearing": 345,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606132",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2246",
-          "label": "2246"
-        }
-      }
-    },
-    {
-      "id": "1798606149_58_2247",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13369589",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "60"
-        },
-        "position": {
-          "latitude": 33.774349212646484,
-          "longitude": -118.10972595214844,
-          "bearing": 270,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606114",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2247",
-          "label": "2247"
-        }
-      }
-    },
-    {
-      "id": "1798606149_59_2248",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325080",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "64"
-        },
-        "position": {
-          "latitude": 33.744998931884766,
-          "longitude": -117.96379852294922,
-          "bearing": 255,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606114",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2248",
-          "label": "2248"
-        }
-      }
-    },
-    {
-      "id": "1798606149_60_2249",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13517180",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "0"
-        },
-        "position": {
-          "latitude": 33.73566436767578,
-          "longitude": -117.81334686279297,
-          "bearing": 210,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606132",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2249",
-          "label": "2249"
-        }
-      }
-    },
-    {
-      "id": "1798606149_61_2254",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13326678",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "66"
-        },
-        "position": {
-          "latitude": 33.734474182128906,
-          "longitude": -117.89511108398438,
-          "bearing": 75,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606104",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2254",
-          "label": "2254"
-        }
-      }
-    },
-    {
-      "id": "1798606149_62_2256",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13326617",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "72"
-        },
-        "position": {
-          "latitude": 33.71560287475586,
-          "longitude": -118.01551818847656,
-          "bearing": 270,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606098",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2256",
-          "label": "2256"
-        }
-      }
-    },
-    {
-      "id": "1798606149_63_2258",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13326614",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "72"
-        },
-        "position": {
-          "latitude": 33.71589279174805,
-          "longitude": -117.8548583984375,
-          "bearing": 90,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606088",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2258",
-          "label": "2258"
-        }
-      }
-    },
-    {
-      "id": "1798606149_64_2260",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325740",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "123"
-        },
-        "position": {
-          "latitude": 33.870018005371094,
-          "longitude": -117.98985290527344,
-          "bearing": 270,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606118",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2260",
-          "label": "2260"
-        }
-      }
-    },
-    {
-      "id": "1798606149_65_2261",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13324937",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "29"
-        },
-        "position": {
-          "latitude": 33.75005340576172,
-          "longitude": -117.98946380615234,
-          "bearing": 345,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606098",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2261",
-          "label": "2261"
-        }
-      }
-    },
-    {
-      "id": "1798606149_66_2328",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13518047",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "0"
-        },
-        "position": {
-          "latitude": 33.764278411865234,
-          "longitude": -117.92378997802734,
-          "bearing": 255,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606081",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2328",
-          "label": "2328"
-        }
-      }
-    },
-    {
-      "id": "1798606149_67_2329",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13324767",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "83"
-        },
-        "position": {
-          "latitude": 33.756507873535156,
-          "longitude": -117.86769104003906,
-          "bearing": 180,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606082",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2329",
-          "label": "2329"
-        }
-      }
-    },
-    {
-      "id": "1798606149_68_2331",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13324765",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "83"
-        },
-        "position": {
-          "latitude": 33.74146270751953,
-          "longitude": -117.83609771728516,
-          "bearing": 285,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606132",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2331",
-          "label": "2331"
-        }
-      }
-    },
-    {
-      "id": "1798606149_69_2333",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13324768",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "83"
-        },
-        "position": {
-          "latitude": 33.85476303100586,
-          "longitude": -117.97624206542969,
-          "bearing": 180,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606090",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "2333",
-          "label": "2333"
-        }
-      }
-    },
-    {
-      "id": "1798606149_70_5127",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13517886",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "0"
-        },
-        "position": {
-          "latitude": 33.643043518066406,
-          "longitude": -117.91893005371094,
-          "bearing": 345,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606100",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5127",
-          "label": "5127"
-        }
-      }
-    },
-    {
-      "id": "1798606149_71_5132",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13350423",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "1"
-        },
-        "position": {
-          "latitude": 33.662445068359375,
-          "longitude": -118.00944519042969,
-          "bearing": 120,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606127",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5132",
-          "label": "5132"
-        }
-      }
-    },
-    {
-      "id": "1798606149_72_5133",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13326387",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "50"
-        },
-        "position": {
-          "latitude": 33.80304718017578,
-          "longitude": -118.02742767333984,
-          "bearing": 270,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606130",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5133",
-          "label": "5133"
-        }
-      }
-    },
-    {
-      "id": "1798606149_73_5137",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13324612",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "43"
-        },
-        "position": {
-          "latitude": 33.84773254394531,
-          "longitude": -117.92417907714844,
-          "bearing": 165,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606128",
+        "timestamp": "1798615152",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5137",
@@ -2003,25 +1004,25 @@
       }
     },
     {
-      "id": "1798606149_74_5141",
+      "id": "1798615169_37_5141",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13324488",
+          "tripId": "13518109",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "56"
+          "routeId": "0"
         },
         "position": {
-          "latitude": 33.7803955078125,
-          "longitude": -117.8669662475586,
-          "bearing": 270,
+          "latitude": 33.76752853393555,
+          "longitude": -117.9205322265625,
+          "bearing": 180,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606135",
+        "timestamp": "1798615136",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5141",
@@ -2030,25 +1031,25 @@
       }
     },
     {
-      "id": "1798606149_75_5142",
+      "id": "1798615169_38_5142",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13324934",
+          "tripId": "13324945",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "29"
         },
         "position": {
-          "latitude": 33.693199157714844,
-          "longitude": -117.98902893066406,
+          "latitude": 33.847198486328125,
+          "longitude": -117.99811553955078,
           "bearing": 180,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606100",
+        "timestamp": "1798615136",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5142",
@@ -2057,25 +1058,25 @@
       }
     },
     {
-      "id": "1798606149_76_5147",
+      "id": "1798615169_39_5147",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13325514",
+          "tripId": "13518214",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "47"
+          "routeId": "0"
         },
         "position": {
-          "latitude": 33.65603256225586,
-          "longitude": -117.9321517944336,
-          "bearing": 210,
+          "latitude": 33.76736068725586,
+          "longitude": -117.9205322265625,
+          "bearing": 165,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606129",
+        "timestamp": "1798615130",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5147",
@@ -2084,25 +1085,25 @@
       }
     },
     {
-      "id": "1798606149_77_5150",
+      "id": "1798615169_40_5150",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13369555",
+          "tripId": "13369595",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "60"
         },
         "position": {
-          "latitude": 33.77521514892578,
-          "longitude": -118.11308288574219,
-          "bearing": 90,
+          "latitude": 33.75918197631836,
+          "longitude": -118.01065826416016,
+          "bearing": 255,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606122",
+        "timestamp": "1798615128",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5150",
@@ -2111,25 +1112,25 @@
       }
     },
     {
-      "id": "1798606149_78_5701",
+      "id": "1798615169_41_5701",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602864",
+          "tripId": "13602867",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "70"
         },
         "position": {
-          "latitude": 33.7298698425293,
-          "longitude": -118.02854919433594,
-          "bearing": 75,
+          "latitude": 33.71778106689453,
+          "longitude": -118.05023193359375,
+          "bearing": 180,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606126",
+        "timestamp": "1798615126",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5701",
@@ -2138,79 +1139,25 @@
       }
     },
     {
-      "id": "1798606149_79_5702",
+      "id": "1798615169_42_5706",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13603254",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "91"
-        },
-        "position": {
-          "latitude": 33.51974868774414,
-          "longitude": -117.66819763183594,
-          "bearing": 75,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606090",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5702",
-          "label": "5702"
-        }
-      }
-    },
-    {
-      "id": "1798606149_80_5704",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13604013",
+          "tripId": "13604049",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "0"
         },
         "position": {
           "latitude": 33.6782341003418,
-          "longitude": -117.75593566894531,
+          "longitude": -117.75598907470703,
           "bearing": 180,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606129",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5704",
-          "label": "5704"
-        }
-      }
-    },
-    {
-      "id": "1798606149_81_5706",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603016",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "79"
-        },
-        "position": {
-          "latitude": 33.67609405517578,
-          "longitude": -117.81611633300781,
-          "bearing": 30,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606088",
+        "timestamp": "1798615148",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5706",
@@ -2219,52 +1166,25 @@
       }
     },
     {
-      "id": "1798606149_82_5707",
+      "id": "1798615169_43_5708",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13603245",
+          "tripId": "13603995",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "91"
+          "routeId": "0"
         },
         "position": {
-          "latitude": 33.504249572753906,
-          "longitude": -117.6641616821289,
-          "bearing": 150,
+          "latitude": 33.6761360168457,
+          "longitude": -117.75666809082031,
+          "bearing": 330,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606132",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5707",
-          "label": "5707"
-        }
-      }
-    },
-    {
-      "id": "1798606149_83_5708",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603515",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "178"
-        },
-        "position": {
-          "latitude": 33.67251968383789,
-          "longitude": -117.98863983154297,
-          "bearing": 165,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606080",
+        "timestamp": "1798615141",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5708",
@@ -2273,133 +1193,25 @@
       }
     },
     {
-      "id": "1798606149_84_5709",
+      "id": "1798615169_44_5723",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13603176",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "90"
-        },
-        "position": {
-          "latitude": 33.603614807128906,
-          "longitude": -117.719482421875,
-          "bearing": 150,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606126",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5709",
-          "label": "5709"
-        }
-      }
-    },
-    {
-      "id": "1798606149_85_5713",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602834",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "59"
-        },
-        "position": {
-          "latitude": 33.78947830200195,
-          "longitude": -117.85724639892578,
-          "bearing": 180,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606134",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5713",
-          "label": "5713"
-        }
-      }
-    },
-    {
-      "id": "1798606149_86_5717",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603253",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "91"
-        },
-        "position": {
-          "latitude": 33.580142974853516,
-          "longitude": -117.6744155883789,
-          "bearing": 165,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606133",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5717",
-          "label": "5717"
-        }
-      }
-    },
-    {
-      "id": "1798606149_87_5718",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603072",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "86"
-        },
-        "position": {
-          "latitude": 33.6840705871582,
-          "longitude": -117.82554626464844,
-          "bearing": 300,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606092",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5718",
-          "label": "5718"
-        }
-      }
-    },
-    {
-      "id": "1798606149_88_5723",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602965",
+          "tripId": "13602950",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "71"
         },
         "position": {
-          "latitude": 33.80707550048828,
-          "longitude": -117.83566284179688,
-          "bearing": 345,
+          "latitude": 33.64032745361328,
+          "longitude": -117.91985321044922,
+          "bearing": 210,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606101",
+        "timestamp": "1798615101",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5723",
@@ -2408,25 +1220,25 @@
       }
     },
     {
-      "id": "1798606149_89_5726",
+      "id": "1798615169_45_5726",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602833",
+          "tripId": "13603980",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "59"
+          "routeId": "0"
         },
         "position": {
-          "latitude": 33.90874481201172,
-          "longitude": -117.86375427246094,
-          "bearing": 345,
+          "latitude": 33.678192138671875,
+          "longitude": -117.75574493408203,
+          "bearing": 75,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606128",
+        "timestamp": "1798615129",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5726",
@@ -2435,25 +1247,25 @@
       }
     },
     {
-      "id": "1798606149_90_5728",
+      "id": "1798615169_46_5728",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13603449",
+          "tripId": "13603452",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "167"
         },
         "position": {
-          "latitude": 33.76551055908203,
-          "longitude": -117.79637908935547,
-          "bearing": 210,
+          "latitude": 33.82306671142578,
+          "longitude": -117.828125,
+          "bearing": 255,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606132",
+        "timestamp": "1798615132",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5728",
@@ -2462,25 +1274,25 @@
       }
     },
     {
-      "id": "1798606149_91_5730",
+      "id": "1798615169_47_5730",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602865",
+          "tripId": "13602868",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "70"
         },
         "position": {
-          "latitude": 33.72267532348633,
-          "longitude": -118.04216003417969,
-          "bearing": 255,
+          "latitude": 33.73048400878906,
+          "longitude": -117.95475769042969,
+          "bearing": 270,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606134",
+        "timestamp": "1798615134",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5730",
@@ -2489,133 +1301,25 @@
       }
     },
     {
-      "id": "1798606149_92_5739",
+      "id": "1798615169_48_5747",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13603520",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "178"
-        },
-        "position": {
-          "latitude": 33.673423767089844,
-          "longitude": -117.91883087158203,
-          "bearing": 270,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606078",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5739",
-          "label": "5739"
-        }
-      }
-    },
-    {
-      "id": "1798606149_93_5740",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603993",
+          "tripId": "13604027",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "0"
         },
         "position": {
-          "latitude": 33.6784782409668,
-          "longitude": -117.75617980957031,
-          "bearing": 75,
+          "latitude": 33.67802810668945,
+          "longitude": -117.75515747070312,
+          "bearing": 45,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606095",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5740",
-          "label": "5740"
-        }
-      }
-    },
-    {
-      "id": "1798606149_94_5741",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603091",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "89"
-        },
-        "position": {
-          "latitude": 33.56657409667969,
-          "longitude": -117.76400756835938,
-          "bearing": 180,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606127",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5741",
-          "label": "5741"
-        }
-      }
-    },
-    {
-      "id": "1798606149_95_5742",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603074",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "86"
-        },
-        "position": {
-          "latitude": 33.629310607910156,
-          "longitude": -117.69157409667969,
-          "bearing": 135,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606103",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5742",
-          "label": "5742"
-        }
-      }
-    },
-    {
-      "id": "1798606149_96_5747",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603020",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "79"
-        },
-        "position": {
-          "latitude": 33.721317291259766,
-          "longitude": -117.78446960449219,
-          "bearing": 120,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606096",
+        "timestamp": "1798615096",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5747",
@@ -2624,133 +1328,52 @@
       }
     },
     {
-      "id": "1798606149_97_5749",
+      "id": "1798615169_49_5755",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13603131",
+          "tripId": "13603999",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "89"
+          "routeId": "0"
         },
         "position": {
-          "latitude": 33.645179748535156,
-          "longitude": -117.664794921875,
-          "bearing": 30,
+          "latitude": 33.66815948486328,
+          "longitude": -117.81986236572266,
+          "bearing": 105,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606116",
+        "timestamp": "1798615120",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
-          "id": "5749",
-          "label": "5749"
+          "id": "5755",
+          "label": "5755"
         }
       }
     },
     {
-      "id": "1798606149_98_5750",
+      "id": "1798615169_50_5759",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13603054",
+          "tripId": "13602889",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "85"
+          "routeId": "70"
         },
         "position": {
-          "latitude": 33.62738037109375,
-          "longitude": -117.65157318115234,
-          "bearing": 180,
+          "latitude": 33.727359771728516,
+          "longitude": -117.91387176513672,
+          "bearing": 75,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606081",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5750",
-          "label": "5750"
-        }
-      }
-    },
-    {
-      "id": "1798606149_99_5756",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603055",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "85"
-        },
-        "position": {
-          "latitude": 33.56287384033203,
-          "longitude": -117.6581802368164,
-          "bearing": 360,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606114",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5756",
-          "label": "5756"
-        }
-      }
-    },
-    {
-      "id": "1798606149_100_5757",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603175",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "90"
-        },
-        "position": {
-          "latitude": 33.58708953857422,
-          "longitude": -117.70999908447266,
-          "bearing": 330,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606129",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5757",
-          "label": "5757"
-        }
-      }
-    },
-    {
-      "id": "1798606149_101_5759",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603432",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "167"
-        },
-        "position": {
-          "latitude": 33.70043182373047,
-          "longitude": -117.7578353881836,
-          "bearing": 30,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606097",
+        "timestamp": "1798615098",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5759",
@@ -2759,52 +1382,25 @@
       }
     },
     {
-      "id": "1798606149_102_5766",
+      "id": "1798615169_51_5772",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13603241",
+          "tripId": "13604001",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "91"
+          "routeId": "0"
         },
         "position": {
-          "latitude": 33.593502044677734,
-          "longitude": -117.68724822998047,
-          "bearing": 270,
+          "latitude": 33.67856216430664,
+          "longitude": -117.75559997558594,
+          "bearing": 75,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606093",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5766",
-          "label": "5766"
-        }
-      }
-    },
-    {
-      "id": "1798606149_103_5772",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603448",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "167"
-        },
-        "position": {
-          "latitude": 33.65114212036133,
-          "longitude": -117.84130096435547,
-          "bearing": 45,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606125",
+        "timestamp": "1798615126",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5772",
@@ -2813,160 +1409,25 @@
       }
     },
     {
-      "id": "1798606149_104_5777",
+      "id": "1798615169_52_5787",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602836",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "59"
-        },
-        "position": {
-          "latitude": 33.6483039855957,
-          "longitude": -117.83828735351562,
-          "bearing": 105,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606116",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5777",
-          "label": "5777"
-        }
-      }
-    },
-    {
-      "id": "1798606149_105_5778",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602968",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "71"
-        },
-        "position": {
-          "latitude": 33.79042434692383,
-          "longitude": -117.83585357666016,
-          "bearing": 180,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606118",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5778",
-          "label": "5778"
-        }
-      }
-    },
-    {
-      "id": "1798606149_106_5780",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602260",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "25"
-        },
-        "position": {
-          "latitude": 33.85883331298828,
-          "longitude": -118.0028305053711,
-          "bearing": 75,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606119",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5780",
-          "label": "5780"
-        }
-      }
-    },
-    {
-      "id": "1798606149_107_5783",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602507",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "35"
-        },
-        "position": {
-          "latitude": 33.69656753540039,
-          "longitude": -117.95417022705078,
-          "bearing": 345,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606088",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5783",
-          "label": "5783"
-        }
-      }
-    },
-    {
-      "id": "1798606149_108_5786",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603904",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "0"
-        },
-        "position": {
-          "latitude": 33.9007682800293,
-          "longitude": -117.88145446777344,
-          "bearing": 180,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606099",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5786",
-          "label": "5786"
-        }
-      }
-    },
-    {
-      "id": "1798606149_109_5787",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602697",
+          "tripId": "13602699",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "42"
         },
         "position": {
-          "latitude": 33.83260726928711,
-          "longitude": -117.94197082519531,
-          "bearing": 270,
+          "latitude": 33.83515548706055,
+          "longitude": -117.83935546875,
+          "bearing": 285,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606124",
+        "timestamp": "1798615110",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5787",
@@ -2975,52 +1436,25 @@
       }
     },
     {
-      "id": "1798606149_110_5788",
+      "id": "1798615169_53_5789",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13603350",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "143"
-        },
-        "position": {
-          "latitude": 33.91042709350586,
-          "longitude": -117.93118286132812,
-          "bearing": 165,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606126",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5788",
-          "label": "5788"
-        }
-      }
-    },
-    {
-      "id": "1798606149_111_5789",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602799",
+          "tripId": "13602802",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "59"
         },
         "position": {
-          "latitude": 33.784217834472656,
-          "longitude": -117.85315704345703,
-          "bearing": 165,
+          "latitude": 33.917911529541016,
+          "longitude": -117.86385345458984,
+          "bearing": 360,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606125",
+        "timestamp": "1798615125",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5789",
@@ -3029,52 +1463,25 @@
       }
     },
     {
-      "id": "1798606149_112_5790",
+      "id": "1798615169_54_5799",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602967",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "71"
-        },
-        "position": {
-          "latitude": 33.670955657958984,
-          "longitude": -117.88699340820312,
-          "bearing": 315,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606085",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5790",
-          "label": "5790"
-        }
-      }
-    },
-    {
-      "id": "1798606149_113_5799",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13603694",
+          "tripId": "13603870",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "0"
         },
         "position": {
-          "latitude": 33.915733337402344,
-          "longitude": -117.88359069824219,
-          "bearing": 195,
+          "latitude": 33.85755920410156,
+          "longitude": -117.89093017578125,
+          "bearing": 210,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606110",
+        "timestamp": "1798615141",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5799",
@@ -3083,295 +1490,133 @@
       }
     },
     {
-      "id": "1798606149_114_5808",
+      "id": "1798615169_55_5804",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13516712",
+          "tripId": "13518153",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "0"
         },
         "position": {
-          "latitude": 33.70277786254883,
-          "longitude": -117.9261703491211,
+          "latitude": 33.70310592651367,
+          "longitude": -117.92626953125,
           "bearing": 135,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606082",
+        "timestamp": "1798615118",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
-          "id": "5808",
-          "label": "5808"
+          "id": "5804",
+          "label": "5804"
         }
       }
     },
     {
-      "id": "1798606149_115_5814",
+      "id": "1798615169_56_5806",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13603851",
+          "tripId": "13326421",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "0"
+          "routeId": "50"
         },
         "position": {
-          "latitude": 33.68962097167969,
-          "longitude": -117.84212493896484,
-          "bearing": 30,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606132",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5814",
-          "label": "5814"
-        }
-      }
-    },
-    {
-      "id": "1798606149_116_5815",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602562",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "38"
-        },
-        "position": {
-          "latitude": 33.865535736083984,
-          "longitude": -118.09539031982422,
+          "latitude": 33.80300521850586,
+          "longitude": -117.96802520751953,
           "bearing": 75,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606132",
+        "timestamp": "1798615114",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
-          "id": "5815",
-          "label": "5815"
+          "id": "5806",
+          "label": "5806"
         }
       }
     },
     {
-      "id": "1798606149_117_5826",
+      "id": "1798615169_57_5825",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13603868",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "0"
-        },
-        "position": {
-          "latitude": 33.64332962036133,
-          "longitude": -117.91960906982422,
-          "bearing": 75,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606126",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5826",
-          "label": "5826"
-        }
-      }
-    },
-    {
-      "id": "1798606149_118_5828",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602262",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "25"
-        },
-        "position": {
-          "latitude": 33.67654800415039,
-          "longitude": -118.00176239013672,
-          "bearing": 165,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606128",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5828",
-          "label": "5828"
-        }
-      }
-    },
-    {
-      "id": "1798606149_119_5831",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602966",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "71"
-        },
-        "position": {
-          "latitude": 33.692623138427734,
-          "longitude": -117.85680389404297,
-          "bearing": 60,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606102",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5831",
-          "label": "5831"
-        }
-      }
-    },
-    {
-      "id": "1798606149_120_5832",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602326",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "26"
-        },
-        "position": {
-          "latitude": 33.887489318847656,
-          "longitude": -117.8659439086914,
-          "bearing": 360,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606133",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5832",
-          "label": "5832"
-        }
-      }
-    },
-    {
-      "id": "1798606149_121_5833",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602798",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "59"
-        },
-        "position": {
-          "latitude": 33.709068298339844,
-          "longitude": -117.85214233398438,
-          "bearing": 210,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606094",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5833",
-          "label": "5833"
-        }
-      }
-    },
-    {
-      "id": "1798606149_122_5836",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602696",
+          "tripId": "13602700",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "42"
         },
         "position": {
-          "latitude": 33.83149719238281,
-          "longitude": -118.07118225097656,
-          "bearing": 255,
+          "latitude": 33.83186721801758,
+          "longitude": -118.02893829345703,
+          "bearing": 270,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606122",
+        "timestamp": "1798615120",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
-          "id": "5836",
-          "label": "5836"
+          "id": "5825",
+          "label": "5825"
         }
       }
     },
     {
-      "id": "1798606149_123_5843",
+      "id": "1798615169_58_5838",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602450",
+          "tripId": "13603324",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "33"
+          "routeId": "129"
         },
         "position": {
-          "latitude": 33.80086898803711,
-          "longitude": -117.9755630493164,
+          "latitude": 33.91811752319336,
+          "longitude": -117.89909362792969,
+          "bearing": 285,
+          "odometer": 0,
+          "speed": 0
+        },
+        "currentStopSequence": 0,
+        "currentStatus": "INCOMING_AT",
+        "timestamp": "1798615106",
+        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
+        "vehicle": {
+          "id": "5838",
+          "label": "5838"
+        }
+      }
+    },
+    {
+      "id": "1798615169_59_5846",
+      "isDeleted": false,
+      "vehicle": {
+        "trip": {
+          "tripId": "13602702",
+          "startDate": "20261229",
+          "scheduleRelationship": "SCHEDULED",
+          "routeId": "42"
+        },
+        "position": {
+          "latitude": 33.82984924316406,
+          "longitude": -118.07190704345703,
           "bearing": 345,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606111",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5843",
-          "label": "5843"
-        }
-      }
-    },
-    {
-      "id": "1798606149_124_5846",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13602591",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "42"
-        },
-        "position": {
-          "latitude": 33.83243942260742,
-          "longitude": -117.9595718383789,
-          "bearing": 75,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606083",
+        "timestamp": "1798615143",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5846",
@@ -3380,52 +1625,25 @@
       }
     },
     {
-      "id": "1798606149_125_5847",
+      "id": "1798615169_60_5849",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13602255",
+          "tripId": "13324770",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "25"
+          "routeId": "83"
         },
         "position": {
-          "latitude": 33.67770004272461,
-          "longitude": -118.00161743164062,
-          "bearing": 345,
+          "latitude": 33.858055114746094,
+          "longitude": -117.97638702392578,
+          "bearing": 165,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606115",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5847",
-          "label": "5847"
-        }
-      }
-    },
-    {
-      "id": "1798606149_126_5849",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325123",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "64"
-        },
-        "position": {
-          "latitude": 33.744998931884766,
-          "longitude": -117.92933654785156,
-          "bearing": 75,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606091",
+        "timestamp": "1798615151",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5849",
@@ -3434,25 +1652,25 @@
       }
     },
     {
-      "id": "1798606149_127_5852",
+      "id": "1798615169_61_5852",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13324605",
+          "tripId": "13324595",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "43"
         },
         "position": {
-          "latitude": 33.80300521850586,
-          "longitude": -117.91552734375,
-          "bearing": 180,
+          "latitude": 33.87055206298828,
+          "longitude": -117.91975402832031,
+          "bearing": 360,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606120",
+        "timestamp": "1798615095",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5852",
@@ -3461,52 +1679,25 @@
       }
     },
     {
-      "id": "1798606149_128_5854",
+      "id": "1798615169_62_5855",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13326096",
+          "tripId": "13517958",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "37"
+          "routeId": "0"
         },
         "position": {
-          "latitude": 33.80353927612305,
-          "longitude": -117.94158172607422,
-          "bearing": 165,
+          "latitude": 33.70289993286133,
+          "longitude": -117.9267578125,
+          "bearing": 30,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606134",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5854",
-          "label": "5854"
-        }
-      }
-    },
-    {
-      "id": "1798606149_129_5855",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13324604",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "43"
-        },
-        "position": {
-          "latitude": 33.73878860473633,
-          "longitude": -117.92019653320312,
-          "bearing": 165,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606130",
+        "timestamp": "1798615130",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5855",
@@ -3515,52 +1706,25 @@
       }
     },
     {
-      "id": "1798606149_130_5856",
+      "id": "1798615169_63_5857",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13369591",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "60"
-        },
-        "position": {
-          "latitude": 33.76016616821289,
-          "longitude": -117.88568115234375,
-          "bearing": 270,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606134",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5856",
-          "label": "5856"
-        }
-      }
-    },
-    {
-      "id": "1798606149_131_5857",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13516729",
+          "tripId": "13517742",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "0"
         },
         "position": {
-          "latitude": 33.70183181762695,
-          "longitude": -117.93229675292969,
-          "bearing": 75,
+          "latitude": 33.70306396484375,
+          "longitude": -117.92578125,
+          "bearing": 345,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606130",
+        "timestamp": "1798615138",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "5857",
@@ -3569,106 +1733,52 @@
       }
     },
     {
-      "id": "1798606149_132_5862",
+      "id": "1798615169_64_5858",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13324943",
+          "tripId": "13326732",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "29"
+          "routeId": "66"
         },
         "position": {
-          "latitude": 33.84251403808594,
-          "longitude": -117.99714660644531,
-          "bearing": 150,
+          "latitude": 33.7049560546875,
+          "longitude": -117.78807067871094,
+          "bearing": 120,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606120",
+        "timestamp": "1798615142",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
-          "id": "5862",
-          "label": "5862"
+          "id": "5858",
+          "label": "5858"
         }
       }
     },
     {
-      "id": "1798606149_133_5864",
+      "id": "1798615169_65_7535",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13326097",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "37"
-        },
-        "position": {
-          "latitude": 33.91100311279297,
-          "longitude": -117.94819641113281,
-          "bearing": 195,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606120",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5864",
-          "label": "5864"
-        }
-      }
-    },
-    {
-      "id": "1798606149_134_5866",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13350418",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "1"
-        },
-        "position": {
-          "latitude": 33.4814338684082,
-          "longitude": -117.72103118896484,
-          "bearing": 135,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606091",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "5866",
-          "label": "5866"
-        }
-      }
-    },
-    {
-      "id": "1798606149_135_7535",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13324161",
+          "tripId": "13324196",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "55"
         },
         "position": {
-          "latitude": 33.705162048339844,
-          "longitude": -117.8663330078125,
-          "bearing": 270,
+          "latitude": 33.74540710449219,
+          "longitude": -117.86769104003906,
+          "bearing": 330,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606092",
+        "timestamp": "1798615153",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "7535",
@@ -3677,79 +1787,52 @@
       }
     },
     {
-      "id": "1798606149_136_7547",
+      "id": "1798615169_66_7550",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13324603",
+          "tripId": "13518075",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
-          "routeId": "43"
+          "routeId": "0"
         },
         "position": {
-          "latitude": 33.67185974121094,
-          "longitude": -117.91941833496094,
-          "bearing": 180,
+          "latitude": 33.76584243774414,
+          "longitude": -117.94241333007812,
+          "bearing": 75,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606133",
+        "timestamp": "1798615118",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
-          "id": "7547",
-          "label": "7547"
+          "id": "7550",
+          "label": "7550"
         }
       }
     },
     {
-      "id": "1798606149_137_7554",
+      "id": "1798615169_67_7555",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13325633",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "54"
-        },
-        "position": {
-          "latitude": 33.78779602050781,
-          "longitude": -117.8780517578125,
-          "bearing": 90,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606089",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "7554",
-          "label": "7554"
-        }
-      }
-    },
-    {
-      "id": "1798606149_138_7555",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325553",
+          "tripId": "13325552",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "47"
         },
         "position": {
-          "latitude": 33.80777359008789,
-          "longitude": -117.90628814697266,
-          "bearing": 180,
+          "latitude": 33.74968338012695,
+          "longitude": -117.9041976928711,
+          "bearing": 15,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606089",
+        "timestamp": "1798615149",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "7555",
@@ -3758,25 +1841,25 @@
       }
     },
     {
-      "id": "1798606149_139_7563",
+      "id": "1798615169_68_7563",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13324763",
+          "tripId": "13324771",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "83"
         },
         "position": {
-          "latitude": 33.806419372558594,
-          "longitude": -117.91523742675781,
-          "bearing": 345,
+          "latitude": 33.754371643066406,
+          "longitude": -117.85233306884766,
+          "bearing": 270,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606121",
+        "timestamp": "1798615138",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "7563",
@@ -3785,187 +1868,25 @@
       }
     },
     {
-      "id": "1798606149_140_7567",
+      "id": "1798615169_69_7614",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13369590",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "60"
-        },
-        "position": {
-          "latitude": 33.75922393798828,
-          "longitude": -117.99821472167969,
-          "bearing": 270,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606113",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "7567",
-          "label": "7567"
-        }
-      }
-    },
-    {
-      "id": "1798606149_141_7570",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13350425",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "1"
-        },
-        "position": {
-          "latitude": 33.408748626708984,
-          "longitude": -117.5995101928711,
-          "bearing": 330,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606103",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "7570",
-          "label": "7570"
-        }
-      }
-    },
-    {
-      "id": "1798606149_142_7575",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325655",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "54"
-        },
-        "position": {
-          "latitude": 33.78368377685547,
-          "longitude": -118.02859497070312,
-          "bearing": 360,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606081",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "7575",
-          "label": "7575"
-        }
-      }
-    },
-    {
-      "id": "1798606149_143_7602",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13517794",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "0"
-        },
-        "position": {
-          "latitude": 33.65245819091797,
-          "longitude": -117.86215209960938,
-          "bearing": 330,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606088",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "7602",
-          "label": "7602"
-        }
-      }
-    },
-    {
-      "id": "1798606149_144_7603",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13326378",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "50"
-        },
-        "position": {
-          "latitude": 33.80345916748047,
-          "longitude": -117.9156265258789,
-          "bearing": 270,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606102",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "7603",
-          "label": "7603"
-        }
-      }
-    },
-    {
-      "id": "1798606149_145_7611",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325808",
+          "tripId": "13325865",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "57"
         },
         "position": {
-          "latitude": 33.61282730102539,
-          "longitude": -117.87464904785156,
-          "bearing": 240,
+          "latitude": 33.74257278442383,
+          "longitude": -117.88529205322266,
+          "bearing": 180,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606096",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "7611",
-          "label": "7611"
-        }
-      }
-    },
-    {
-      "id": "1798606149_146_7614",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325885",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "57"
-        },
-        "position": {
-          "latitude": 33.70692825317383,
-          "longitude": -117.88543701171875,
-          "bearing": 360,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606131",
+        "timestamp": "1798615131",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "7614",
@@ -3974,25 +1895,25 @@
       }
     },
     {
-      "id": "1798606149_147_7616",
+      "id": "1798615169_70_7616",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13325883",
+          "tripId": "13325864",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "57"
         },
         "position": {
-          "latitude": 33.760372161865234,
-          "longitude": -117.88485717773438,
-          "bearing": 360,
+          "latitude": 33.676795959472656,
+          "longitude": -117.8876724243164,
+          "bearing": 210,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606099",
+        "timestamp": "1798615116",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "7616",
@@ -4001,25 +1922,25 @@
       }
     },
     {
-      "id": "1798606149_148_7620",
+      "id": "1798615169_71_7620",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13325862",
+          "tripId": "13325810",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "57"
         },
         "position": {
-          "latitude": 33.75457763671875,
-          "longitude": -117.88514709472656,
-          "bearing": 180,
+          "latitude": 33.83679962158203,
+          "longitude": -117.8891830444336,
+          "bearing": 360,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606096",
+        "timestamp": "1798615097",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
           "id": "7620",
@@ -4028,83 +1949,29 @@
       }
     },
     {
-      "id": "1798606149_149_7628",
+      "id": "1798615169_72_7626",
       "isDeleted": false,
       "vehicle": {
         "trip": {
-          "tripId": "13325882",
+          "tripId": "13325811",
           "startDate": "20261229",
           "scheduleRelationship": "SCHEDULED",
           "routeId": "57"
         },
         "position": {
-          "latitude": 33.88033676147461,
-          "longitude": -117.88961791992188,
-          "bearing": 345,
+          "latitude": 33.70088577270508,
+          "longitude": -117.88543701171875,
+          "bearing": 360,
           "odometer": 0,
           "speed": 0
         },
         "currentStopSequence": 0,
         "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606100",
+        "timestamp": "1798615146",
         "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
         "vehicle": {
-          "id": "7628",
-          "label": "7628"
-        }
-      }
-    },
-    {
-      "id": "1798606149_150_7631",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325861",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "57"
-        },
-        "position": {
-          "latitude": 33.6404914855957,
-          "longitude": -117.86934661865234,
-          "bearing": 195,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606115",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "7631",
-          "label": "7631"
-        }
-      }
-    },
-    {
-      "id": "1798606149_151_7634",
-      "isDeleted": false,
-      "vehicle": {
-        "trip": {
-          "tripId": "13325863",
-          "startDate": "20261229",
-          "scheduleRelationship": "SCHEDULED",
-          "routeId": "57"
-        },
-        "position": {
-          "latitude": 33.83967590332031,
-          "longitude": -117.8894271850586,
-          "bearing": 180,
-          "odometer": 0,
-          "speed": 0
-        },
-        "currentStopSequence": 0,
-        "currentStatus": "INCOMING_AT",
-        "timestamp": "1798606127",
-        "congestionLevel": "UNKNOWN_CONGESTION_LEVEL",
-        "vehicle": {
-          "id": "7634",
-          "label": "7634"
+          "id": "7626",
+          "label": "7626"
         }
       }
     }

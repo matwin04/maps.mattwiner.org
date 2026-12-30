@@ -40,12 +40,18 @@
     },
     {
       "agencyKey":"BG",
-      "agencyName":"Bell Gardens Transit"
+      "agencyName":"Bell Gardens Transit",
+      "staticUrl": "https://raw.githubusercontent.com/LACMTA/los-angeles-regional-gtfs/main/bellgardens-ca-us/bellgardens-ca-us.zip"
     },
     {
       "agencyKey":"BB",
       "agencyName":"Big Blue Bus",
       "staticUrl":"https://www.bigbluebus.com/gtfs/current.zip"
+    },
+    {
+      "agencyKey": "BCT",
+      "agencyName": "Beach Cities Transit",
+      "staticUrl": "https://redondobeachbct.com/gtfs"
     }
 
   ]

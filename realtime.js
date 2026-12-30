@@ -44,9 +44,7 @@ function buildUrl(url, apiKey) {
 async function downloadAgencyFeeds(agency) {
     try {
         const outputDir = path.join(config.feedsDir, agency.agencyKey, 'realtime');
-
         ensureDirectory(outputDir);
-
         const vehicleFile = path.join(
             outputDir,
             'vehicle_positions.json'
