@@ -5,6 +5,7 @@
   "main": "main.js",
   "scripts": {
     "run": "node main.js",
+    "dev": "nodemon main.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "type": "module",
@@ -17,6 +18,7 @@
     "gtfs": "^4.21.0",
     "gtfs-realtime": "^0.4.3",
     "gtfs-to-geojson": "^3.8.8",
+    "nodemon": "^3.1.15",
     "postgres": "^3.4.9"
   }
 }

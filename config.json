@@ -24,6 +24,7 @@
     {
       "agencyKey": "LAX-AT",
       "agencyName": "Arcadia Transit",
+      "staticUrl": "https://passio3.com/ArcadiaCity/passioTransit/gtfs/google_transit.zip",
       "vehicleUrl": "https://passio3.com/ArcadiaCity/passioTransit/gtfs/realtime/vehiclePositions",
       "tripUrl": "https://passio3.com/ArcadiaCity/passioTransit/gtfs/realtime/tripUpdates"
     },
